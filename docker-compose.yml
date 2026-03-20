@@ -1,0 +1,5 @@
+services:
+  ml-pipeline:
+    build: .
+    volumes:
+      - ./results:/app/results
